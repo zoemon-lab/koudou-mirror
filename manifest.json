@@ -1,0 +1,17 @@
+{
+  "name": "コウドウミラー｜行動評定の参考シート",
+  "short_name": "コウドウミラー",
+  "description": "通知表「行動の記録」の参考に。子どもは選ぶだけで行動をふりかえり、先生は回答を一覧にして○をつける参考にできます。データは端末の中だけ。",
+  "id": "/koudou-mirror/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f8f6",
+  "theme_color": "#1f9a8a",
+  "lang": "ja",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
